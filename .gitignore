@@ -1,0 +1,7 @@
+docs/plans/
+build/
+DerivedData/
+Configurations/Local.xcconfig
+xcuserdata/
+*.xcuserstate
+.DS_Store
