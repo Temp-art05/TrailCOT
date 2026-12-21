@@ -1,9 +1,10 @@
 import Foundation
 
-/// Lưu tuyến đã import: Documents/Routes/<id>/{route.gpx, config.json, progress.json}.
+/// Lưu tuyến đã import: Application Support/Routes/<id>/{route.gpx, config.json, progress.json}.
+/// (Documents để trống cho file của người dùng: hiện trong app Tệp → Trên iPhone → Trail COT.)
 enum RouteStore {
     static var root: URL {
-        let d = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0]
+        let d = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
             .appendingPathComponent("Routes", isDirectory: true)
         try? FileManager.default.createDirectory(at: d, withIntermediateDirectories: true)
         return d
